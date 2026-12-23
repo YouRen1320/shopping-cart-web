@@ -2,7 +2,7 @@
 
 使用 Vue 3、TypeScript、Vite 和 Tailwind CSS 实现的商品列表页面，包含站点头部、商品卡片与示例商品数据。
 
-配套后端：[`shopping_cart_afterEnd`](https://github.com/YouRen1320/shopping_cart_afterEnd)。两个仓库目前尚未完成接口联调。
+配套后端：[`shopping-cart-api`](https://github.com/YouRen1320/shopping-cart-api)。两个仓库目前尚未完成接口联调。
 
 ## 本地运行
 
